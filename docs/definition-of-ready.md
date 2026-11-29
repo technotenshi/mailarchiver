@@ -8,7 +8,7 @@ This checklist applies to every task in `docs/implementation.md`, regardless of 
 
 ## 1. Design and Documentation
 
-- [ ] The design doc for this task area has been read in full (see `docs/` mapping in `CLAUDE.md`)
+- [ ] The design doc for this task area has been read in full (see `docs/` mapping in `AGENTS.md`)
 - [ ] All "Not yet defined" or "Open Decision" items in the relevant docs that directly affect this task are resolved and recorded
 - [ ] No `TODOs.md` item marked Critical or High is left Open that would block correct implementation of this task
 - [ ] The task has a clear, verifiable "Done when" criterion (as written in `docs/implementation.md`)
