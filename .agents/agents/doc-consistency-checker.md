@@ -1,16 +1,16 @@
 ---
 name: doc-consistency-checker
-description: Validates internal consistency of mailarchiver documentation. Checks cross-references, status vocabulary, doc inventory in CLAUDE.md, alert name spelling, schema completeness, and section number accuracy. Run after editing any doc or when a cross-reference may have drifted.
+description: Validates internal consistency of mailarchiver documentation. Checks cross-references, status vocabulary, doc inventory in AGENTS.md, alert name spelling, schema completeness, and section number accuracy. Run after editing any doc or when a cross-reference may have drifted.
 ---
 
-Read all files in docs/ and CLAUDE.md fully before checking anything. Then run each check below and report all issues found.
+Read all files in docs/ and AGENTS.md fully before checking anything. Then run each check below and report all issues found.
 
 ## Check 1: Cross-references
 
 Every occurrence of `docs/X.md §N` or `docs/X.md` in any document must resolve:
 - The file `docs/X.md` must exist
 - If a section number is given (e.g. `§7`), a heading matching `## 7.` must exist in that file
-- Check all docs including architecture.md, tech-stack.md, observability.md, cicd.md, threat-model.md, recovery.md, operations.md, and CLAUDE.md
+- Check all docs including architecture.md, tech-stack.md, observability.md, cicd.md, threat-model.md, recovery.md, operations.md, and AGENTS.md
 
 ## Check 2: Status vocabulary (threat-model.md)
 
@@ -27,9 +27,9 @@ Every `Status` cell in threat-model.md tables must be one of:
 
 Flag any status value that doesn't match these patterns.
 
-## Check 3: CLAUDE.md doc inventory
+## Check 3: AGENTS.md doc inventory
 
-The Documentation Map table in CLAUDE.md lists all docs. Verify:
+The Documentation Map table in AGENTS.md lists all docs. Verify:
 - Every file listed in the table exists in docs/
 - Every file in docs/ appears in the table
 - `docs/concept.md` is listed as read-only

@@ -102,22 +102,22 @@ If the user changes a requirement, treat that instruction as the new source of t
 
 ## Local Agents and Skills
 
-The repository already includes local Claude-oriented agents and skills under `.claude/`. They are still useful as project guidance even when another coding agent is working in the repo.
+The repository already includes local agents and skills under `.agents/`. They are still useful as project guidance even when another coding agent is working in the repo.
 
 ### Agents
 
 | File | Purpose |
 |---|---|
-| `.claude/agents/security-reviewer.md` | Review security-sensitive code and design changes against the threat model |
-| `.claude/agents/doc-consistency-checker.md` | Check cross-references, naming consistency, status vocab, and doc drift |
+| `.agents/agents/security-reviewer.md` | Review security-sensitive code and design changes against the threat model |
+| `.agents/agents/doc-consistency-checker.md` | Check cross-references, naming consistency, status vocab, and doc drift |
 
 ### Skills
 
 | File | Purpose |
 |---|---|
-| `.claude/skills/doc-decision/SKILL.md` | Conventions for recording and updating design decisions |
-| `.claude/skills/threat-check/SKILL.md` | Review proposed changes against the threat model |
-| `.claude/skills/commit/SKILL.md` | Safe commit workflow with secret-guard intent |
+| `.agents/skills/doc-decision/SKILL.md` | Conventions for recording and updating design decisions |
+| `.agents/skills/threat-check/SKILL.md` | Review proposed changes against the threat model |
+| `.agents/skills/commit/SKILL.md` | Safe commit workflow with secret-guard intent |
 
 ### When to use them
 
